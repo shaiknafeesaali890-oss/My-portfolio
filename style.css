@@ -1,0 +1,123 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+     background-color: pink;
+     text-align: center;
+     font-family: Georgia,serif;
+}
+h1{  color: red;
+}
+p{
+  font-size: 16px;
+}
+.hero-image{
+     width: 90%;
+     max-width: 6p0px ;
+     border-radius: 20px;
+}
+.about{
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+}
+h2{
+  color: darkblue;
+  font-size: 40px;
+}
+.about p{
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: left;
+}
+.skills{
+    width: 95%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+.skills ul{
+         display: inline-block;
+         text-align: left;
+        font-size: 20px;
+        line-height: 2;
+}
+.card{
+  background-color: white;
+         margin: 20px;
+        padding: 30px;
+  border-radius: 15px ;
+}
+nav{
+    background-color: darkblue;
+        padding: 15px;
+       display: flex; 
+  justify-content: center; 
+           gap: 20px;
+}
+nav a{
+            color: white;
+  text-decoration: none;
+       font-size: 20px ;
+      font-weight: bold;
+}
+nav a:hover{
+     color: yellow;
+}
+button{
+    background-color: darkblue;
+              color: white;
+          padding: 12px 25px;
+          border: none; 
+    border-radius: 10px;
+    font-size: 18px;
+}
+button:hover{
+        background-color: blue;
+}
+footer{
+    background-color: darkblue;
+         color: white;
+         text-align: center ;
+         padding: 20px;
+      margin-top: 40px;
+      font-size: 18px;
+}
+.card{
+  word-wrap: break-word;
+  overflow-wrap:break-word;
+  box-shadow: 0 6px 15px ;
+  rgba(0,0,0,0.2);
+}
+.card p{
+      overflow-wrap: break-word;
+}
+button{
+    cursor: pointer;
+    transition: 0.3s;
+}
+.projects{
+   width: 90% ;
+   max-width: 800px;
+   margin: 40px auto ;
+}
+.projects h3{
+    color: darkblue;
+  margin-top: 20px ;
+}
+.projects p{
+    font-size: 18px;
+    line-height:1.6;
+}
+.education{
+  width:90% ;
+  max-width:800px ;
+  margin:40px auto ;
+}
+.education h3{
+  color: darkblue;
+  margin-top: 20px;
+}
+.education p{
+  font-size: 18px ;
+  line height: 1.6;
+}
